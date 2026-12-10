@@ -1,0 +1,30 @@
+event_id,name,teams,prize_usd,prize_raw,type,location,start,end,url
+7909,BLAST Bounty 2025 Season 1 Finals,8,500000.0,"$500,000",Intl. LAN,"Copenhagen, Denmark",2025-01-23,2025-01-26,/events/7909/blast-bounty-2025-season-1-finals
+8229,IEM Katowice 2025 Play-in,16,0.0,Other,Intl. LAN,"Katowice, Poland",2025-01-29,2025-01-31,/events/8229/iem-katowice-2025-play-in
+8034,IEM Katowice 2025,16,1250000.0,"$1,250,000",Intl. LAN,"Katowice, Poland",2025-02-01,2025-02-09,/events/8034/iem-katowice-2025
+8043,PGL Cluj-Napoca 2025,16,1250000.0,"$1,250,000",Intl. LAN,"Bucharest & Cluj-Napoca, RO",2025-02-14,2025-02-23,/events/8043/pgl-cluj-napoca-2025
+8035,ESL Pro League Season 21 Stage 1,16,0.0,Other,Intl. LAN,"Stockholm, Sweden",2025-03-01,2025-03-05,/events/8035/esl-pro-league-season-21-stage-1
+8292,ESL Pro League Season 21,16,1000000.0,"$1,000,000",Intl. LAN,"Stockholm, Sweden",2025-03-07,2025-03-16,/events/8292/esl-pro-league-season-21
+8044,PGL Bucharest 2025,16,1250000.0,"$1,250,000",Intl. LAN,"Bucharest, Romania",2025-04-06,2025-04-13,/events/8044/pgl-bucharest-2025
+8036,IEM Melbourne 2025,16,1000000.0,"$1,000,000",Intl. LAN,"Melbourne, Australia",2025-04-21,2025-04-27,/events/8036/iem-melbourne-2025
+8045,PGL Astana 2025,16,1250000.0,"$1,250,000",Intl. LAN,"Astana, Kazakhstan",2025-05-10,2025-05-18,/events/8045/pgl-astana-2025
+8037,IEM Dallas 2025,16,1000000.0,"$1,000,000",Intl. LAN,"Dallas, TX, US",2025-05-19,2025-05-25,/events/8037/iem-dallas-2025
+8436,BLAST.tv Austin Major 2025 Stage 1,16,0.0,Other,Major,"Austin, TX, US",2025-06-03,2025-06-06,/events/8436/blasttv-austin-major-2025-stage-1
+8437,BLAST.tv Austin Major 2025 Stage 2,16,0.0,Other,Major,"Austin, TX, US",2025-06-07,2025-06-10,/events/8437/blasttv-austin-major-2025-stage-2
+7902,BLAST.tv Austin Major 2025,16,1250000.0,"$1,250,000",Major,"Austin, TX, US",2025-06-12,2025-06-22,/events/7902/blasttv-austin-major-2025
+8063,FISSURE Playground 1,16,1000000.0,"$1,000,000",Intl. LAN,"Belgrade, Serbia",2025-07-15,2025-07-20,/events/8063/fissure-playground-1
+8230,IEM Cologne 2025 Stage 1,16,0.0,Other,Intl. LAN,"Cologne, Germany",2025-07-23,2025-07-25,/events/8230/iem-cologne-2025-stage-1
+8038,IEM Cologne 2025,16,1250000.0,"$1,250,000",Intl. LAN,"Cologne, Germany",2025-07-26,2025-08-03,/events/8038/iem-cologne-2025
+7910,BLAST Bounty 2025 Season 2 Finals,8,500000.0,"$500,000",Intl. LAN,Malta,2025-08-14,2025-08-17,/events/7910/blast-bounty-2025-season-2-finals
+8039,Esports World Cup 2025,16,1250000.0,"$1,250,000",Intl. LAN,"Riyadh, Saudi Arabia",2025-08-20,2025-08-24,/events/8039/esports-world-cup-2025
+8064,FISSURE Playground 2,16,1250000.0,"$1,250,000",Intl. LAN,"Belgrade, Serbia",2025-09-12,2025-09-21,/events/8064/fissure-playground-2
+8539,StarLadder StarSeries Fall 2025,8,500000.0,"$500,000",Intl. LAN,"Budapest, Hungary",2025-09-18,2025-09-21,/events/8539/starladder-starseries-fall-2025
+8393,ESL Pro League Season 22 Stage 1,16,0.0,Other,Intl. LAN,"Stockholm, Sweden",2025-09-28,2025-10-02,/events/8393/esl-pro-league-season-22-stage-1
+8040,ESL Pro League Season 22,16,1000000.0,"$1,000,000",Intl. LAN,"Stockholm, Sweden",2025-10-04,2025-10-12,/events/8040/esl-pro-league-season-22
+8027,CS Asia Championships 2025,16,1000000.0,"$1,000,000",Intl. LAN,"Shanghai, China",2025-10-14,2025-10-19,/events/8027/cs-asia-championships-2025
+8067,Thunderpick World Championship 2025,8,850000.0,"$850,000",Intl. LAN,Malta,2025-10-15,2025-10-19,/events/8067/thunderpick-world-championship-2025
+8046,PGL Masters Bucharest 2025,16,1250000.0,"$1,250,000",Intl. LAN,"Bucharest, Romania",2025-10-26,2025-11-01,/events/8046/pgl-masters-bucharest-2025
+8041,IEM Chengdu 2025,16,1000000.0,"$1,000,000",Intl. LAN,"Chengdu, China",2025-11-03,2025-11-09,/events/8041/iem-chengdu-2025
+8504,StarLadder Budapest Major 2025 Stage 1,16,0.0,Other,Major,"Budapest, Hungary",2025-11-24,2025-11-27,/events/8504/starladder-budapest-major-2025-stage-1
+8505,StarLadder Budapest Major 2025 Stage 2,16,80000.0,"$80,000",Major,"Budapest, Hungary",2025-11-29,2025-12-02,/events/8505/starladder-budapest-major-2025-stage-2
+8042,StarLadder Budapest Major 2025,16,1170000.0,"$1,170,000",Major,"Budapest, Hungary",2025-12-04,2025-12-14,/events/8042/starladder-budapest-major-2025

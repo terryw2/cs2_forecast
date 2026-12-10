@@ -1,0 +1,9 @@
+date,event_name,format,fav,fav_rank,dog,dog_rank,fav_p,fav_elo_edge,fav_minus_dog_new_players
+2026-10-06,ESL Pro League Season 24,bo3,Spirit,1.0,1win,33.0,0.9277267909835698,284.0,0
+2026-08-12,Esports World Cup 2026,bo1,Spirit,2.0,JiJieHao,44.0,0.9176623169866986,269.0,0
+2026-08-27,BLAST Open Porto 2026,bo3,Vitality,4.0,Inner Circle,34.0,0.9051860867067888,312.0,1
+2026-10-30,PGL Masters Bucharest 2026,bo3,Vitality,2.0,Nemiga,21.0,0.8947755269689806,287.0,0
+2026-09-17,StarLadder StarSeries Fall 2026,bo3,MOUZ,3.0,NRG,50.0,0.886746577294999,277.0,-2
+2026-08-14,Esports World Cup 2026,bo3,Vitality,4.0,B8,19.0,0.8774891829254434,316.0,0
+2026-10-24,PGL Masters Bucharest 2026,bo3,Spirit,1.0,BETBOOM,9.0,0.8398902927416794,192.0,0
+2026-10-24,PGL Masters Bucharest 2026,bo3,MOUZ,4.0,Liquid,27.0,0.8253547920311564,234.0,0

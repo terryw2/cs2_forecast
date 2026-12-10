@@ -1,0 +1,159 @@
+{
+  "elo": {
+    "mode": "map",
+    "k": 12.0,
+    "init_c": 50.0,
+    "mov": true
+  },
+  "models": {
+    "rf_no_momentum": {
+      "kind": "rf",
+      "features": [
+        "rank_logdiff",
+        "elo_diff",
+        "winrate_diff",
+        "map_winrate_diff",
+        "player_rating_diff",
+        "experience_diff",
+        "lineup_change_diff",
+        "fmt_bo1",
+        "fmt_bo5"
+      ],
+      "window": "30/90",
+      "min_history": 5,
+      "params": {
+        "n_estimators": 300,
+        "max_depth": 4,
+        "min_samples_leaf": 50,
+        "max_features": "sqrt"
+      }
+    },
+    "lr_no_momentum": {
+      "kind": "lr",
+      "features": [
+        "rank_logdiff",
+        "elo_diff",
+        "winrate_diff",
+        "map_winrate_diff",
+        "player_rating_diff",
+        "experience_diff",
+        "lineup_change_diff",
+        "fmt_bo1",
+        "fmt_bo5"
+      ],
+      "window": "30/90",
+      "min_history": 0,
+      "params": {
+        "C": 0.01
+      }
+    },
+    "rf_with_momentum": {
+      "kind": "rf",
+      "features": [
+        "rank_logdiff",
+        "elo_diff",
+        "winrate_diff",
+        "map_winrate_diff",
+        "player_rating_diff",
+        "experience_diff",
+        "rating30_diff",
+        "rating_trend_diff",
+        "winrate30_diff",
+        "winrate_trend_diff",
+        "form_resid30_diff",
+        "elo_change30_diff",
+        "rank_change_diff",
+        "lineup_change_diff",
+        "fmt_bo1",
+        "fmt_bo5"
+      ],
+      "window": "30/90",
+      "min_history": 5,
+      "params": {
+        "n_estimators": 300,
+        "max_depth": 4,
+        "min_samples_leaf": 50,
+        "max_features": 0.5
+      }
+    },
+    "lr_with_momentum": {
+      "kind": "lr",
+      "features": [
+        "rank_logdiff",
+        "elo_diff",
+        "winrate_diff",
+        "map_winrate_diff",
+        "player_rating_diff",
+        "experience_diff",
+        "rating30_diff",
+        "rating_trend_diff",
+        "winrate30_diff",
+        "winrate_trend_diff",
+        "form_resid30_diff",
+        "elo_change30_diff",
+        "rank_change_diff",
+        "lineup_change_diff",
+        "fmt_bo1",
+        "fmt_bo5"
+      ],
+      "window": "14/60",
+      "min_history": 0,
+      "params": {
+        "C": 0.01
+      }
+    },
+    "hgb_no_momentum": {
+      "kind": "hgb",
+      "features": [
+        "rank_logdiff",
+        "elo_diff",
+        "winrate_diff",
+        "map_winrate_diff",
+        "player_rating_diff",
+        "experience_diff",
+        "lineup_change_diff",
+        "fmt_bo1",
+        "fmt_bo5"
+      ],
+      "window": "30/90",
+      "min_history": 5,
+      "params": {
+        "learning_rate": 0.03,
+        "max_depth": 2,
+        "max_iter": 100,
+        "l2_regularization": 1.0,
+        "min_samples_leaf": 40
+      }
+    },
+    "hgb_with_momentum": {
+      "kind": "hgb",
+      "features": [
+        "rank_logdiff",
+        "elo_diff",
+        "winrate_diff",
+        "map_winrate_diff",
+        "player_rating_diff",
+        "experience_diff",
+        "rating30_diff",
+        "rating_trend_diff",
+        "winrate30_diff",
+        "winrate_trend_diff",
+        "form_resid30_diff",
+        "elo_change30_diff",
+        "rank_change_diff",
+        "lineup_change_diff",
+        "fmt_bo1",
+        "fmt_bo5"
+      ],
+      "window": "60/120",
+      "min_history": 5,
+      "params": {
+        "learning_rate": 0.03,
+        "max_depth": 2,
+        "max_iter": 100,
+        "l2_regularization": 1.0,
+        "min_samples_leaf": 40
+      }
+    }
+  }
+}

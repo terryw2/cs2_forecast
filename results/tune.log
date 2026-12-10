@@ -1,0 +1,38 @@
+﻿=== Stage 1: Elo ===
+ mode  k  init_c   mov   n  accuracy  brier  log_loss
+  map 12      50  True 871    0.6602 0.2148    0.6198
+  map  8      50  True 871    0.6556 0.2152    0.6202
+  map 16      50  True 871    0.6510 0.2154    0.6216
+  map  8      50 False 871    0.6521 0.2163    0.6227
+  map 12      50 False 871    0.6533 0.2162    0.6228
+match 24     100 False 871    0.6625 0.2171    0.6243
+(step-3 Elo, map K=12 start 1500: CV acc 0.6406, log loss 0.6314)
+Best Elo: {'mode': 'map', 'k': 12.0, 'init_c': 50.0, 'mov': True}
+built features for window (14, 60)
+built features for window (30, 90)
+built features for window (60, 120)
+
+=== Stages 2-3: momentum windows x models x cold-start filter ===
+  window (14, 60), with_momentum: 12 configs scored
+  window (14, 60), with_momentum: 36 configs scored
+  window (14, 60), with_momentum: 68 configs scored
+  window (30, 90), no_momentum  : 80 configs scored
+  window (30, 90), no_momentum  : 104 configs scored
+  window (30, 90), no_momentum  : 136 configs scored
+  window (30, 90), with_momentum: 148 configs scored
+  window (30, 90), with_momentum: 172 configs scored
+  window (30, 90), with_momentum: 204 configs scored
+  window (60, 120), with_momentum: 216 configs scored
+  window (60, 120), with_momentum: 240 configs scored
+  window (60, 120), with_momentum: 272 configs scored
+
+===== BEST PER MODEL x FEATURE SET (pooled CV over 4 quarters, n = 871) =====
+model      features window  min_history                                                                                                     params  accuracy  brier  log_loss
+   rf   no_momentum  30/90            5                      {"n_estimators": 300, "max_depth": 4, "min_samples_leaf": 50, "max_features": "sqrt"}    0.6590 0.2151    0.6187
+   lr   no_momentum  30/90            0                                                                                                {"C": 0.01}    0.6590 0.2151    0.6194
+   rf with_momentum  30/90            5                         {"n_estimators": 300, "max_depth": 4, "min_samples_leaf": 50, "max_features": 0.5}    0.6648 0.2158    0.6204
+   lr with_momentum  14/60            0                                                                                                {"C": 0.01}    0.6728 0.2161    0.6219
+  hgb   no_momentum  30/90            5 {"learning_rate": 0.03, "max_depth": 2, "max_iter": 100, "l2_regularization": 1.0, "min_samples_leaf": 40}    0.6487 0.2175    0.6249
+  hgb with_momentum 60/120            5 {"learning_rate": 0.03, "max_depth": 2, "max_iter": 100, "l2_regularization": 1.0, "min_samples_leaf": 40}    0.6475 0.2175    0.6254
+
+Saved results/final_configs.json  (total 4.3 min)

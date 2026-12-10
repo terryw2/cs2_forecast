@@ -1,0 +1,371 @@
+event,model,team,hltv_rank,p_title,won
+XSE Pro League Guangzhou 2026,Uniform,BETBOOM,7.0,0.125,False
+XSE Pro League Guangzhou 2026,Uniform,FaZe,20.0,0.125,False
+XSE Pro League Guangzhou 2026,Uniform,PARIVISION,18.0,0.125,False
+XSE Pro League Guangzhou 2026,Uniform,BIG,24.0,0.125,False
+XSE Pro League Guangzhou 2026,Uniform,Alliance,28.0,0.125,False
+XSE Pro League Guangzhou 2026,Uniform,Nemesis,36.0,0.125,False
+XSE Pro League Guangzhou 2026,Uniform,9z,11.0,0.125,True
+XSE Pro League Guangzhou 2026,Uniform,TYLOO,22.0,0.125,False
+XSE Pro League Guangzhou 2026,Rank logistic,BETBOOM,7.0,0.2610108738388483,False
+XSE Pro League Guangzhou 2026,Rank logistic,FaZe,20.0,0.07677379180496328,False
+XSE Pro League Guangzhou 2026,Rank logistic,PARIVISION,18.0,0.10668975453098078,False
+XSE Pro League Guangzhou 2026,Rank logistic,BIG,24.0,0.08075699145846957,False
+XSE Pro League Guangzhou 2026,Rank logistic,Alliance,28.0,0.07467412564771322,False
+XSE Pro League Guangzhou 2026,Rank logistic,Nemesis,36.0,0.0581650744306944,False
+XSE Pro League Guangzhou 2026,Rank logistic,9z,11.0,0.23099958270175502,True
+XSE Pro League Guangzhou 2026,Rank logistic,TYLOO,22.0,0.11092980558657546,False
+XSE Pro League Guangzhou 2026,Elo (tuned),BETBOOM,7.0,0.2004535283807623,False
+XSE Pro League Guangzhou 2026,Elo (tuned),FaZe,20.0,0.17512519579188907,False
+XSE Pro League Guangzhou 2026,Elo (tuned),PARIVISION,18.0,0.14980612956571487,False
+XSE Pro League Guangzhou 2026,Elo (tuned),BIG,24.0,0.04432483134179754,False
+XSE Pro League Guangzhou 2026,Elo (tuned),Alliance,28.0,0.10449552538453882,False
+XSE Pro League Guangzhou 2026,Elo (tuned),Nemesis,36.0,0.05668193731059031,False
+XSE Pro League Guangzhou 2026,Elo (tuned),9z,11.0,0.1828673573910279,True
+XSE Pro League Guangzhou 2026,Elo (tuned),TYLOO,22.0,0.08624549483367917,False
+XSE Pro League Guangzhou 2026,"LR, no momentum",BETBOOM,7.0,0.22266754194150226,False
+XSE Pro League Guangzhou 2026,"LR, no momentum",FaZe,20.0,0.14103917086908724,False
+XSE Pro League Guangzhou 2026,"LR, no momentum",PARIVISION,18.0,0.13504371716435556,False
+XSE Pro League Guangzhou 2026,"LR, no momentum",BIG,24.0,0.06777874968765678,False
+XSE Pro League Guangzhou 2026,"LR, no momentum",Alliance,28.0,0.09102420292587403,False
+XSE Pro League Guangzhou 2026,"LR, no momentum",Nemesis,36.0,0.06562232866678223,False
+XSE Pro League Guangzhou 2026,"LR, no momentum",9z,11.0,0.17573599539906737,True
+XSE Pro League Guangzhou 2026,"LR, no momentum",TYLOO,22.0,0.10108829334567447,False
+XSE Pro League Guangzhou 2026,"RF, no momentum",BETBOOM,7.0,0.21984414540299677,False
+XSE Pro League Guangzhou 2026,"RF, no momentum",FaZe,20.0,0.15211331904112724,False
+XSE Pro League Guangzhou 2026,"RF, no momentum",PARIVISION,18.0,0.13189518053125196,False
+XSE Pro League Guangzhou 2026,"RF, no momentum",BIG,24.0,0.05545750998781077,False
+XSE Pro League Guangzhou 2026,"RF, no momentum",Alliance,28.0,0.1150906141290955,False
+XSE Pro League Guangzhou 2026,"RF, no momentum",Nemesis,36.0,0.079272229484422,False
+XSE Pro League Guangzhou 2026,"RF, no momentum",9z,11.0,0.15407839942679846,True
+XSE Pro League Guangzhou 2026,"RF, no momentum",TYLOO,22.0,0.09224860199649733,False
+BLAST Bounty 2026 Season 2 Finals,Uniform,MOUZ,10.0,0.125,True
+BLAST Bounty 2026 Season 2 Finals,Uniform,3DMAX,22.0,0.125,False
+BLAST Bounty 2026 Season 2 Finals,Uniform,paiN,18.0,0.125,False
+BLAST Bounty 2026 Season 2 Finals,Uniform,Astralis,15.0,0.125,False
+BLAST Bounty 2026 Season 2 Finals,Uniform,FaZe,13.0,0.125,False
+BLAST Bounty 2026 Season 2 Finals,Uniform,The MongolZ,12.0,0.125,False
+BLAST Bounty 2026 Season 2 Finals,Uniform,Liquid,20.0,0.125,False
+BLAST Bounty 2026 Season 2 Finals,Uniform,Spirit,3.0,0.125,False
+BLAST Bounty 2026 Season 2 Finals,Rank logistic,MOUZ,10.0,0.12210440080668813,True
+BLAST Bounty 2026 Season 2 Finals,Rank logistic,3DMAX,22.0,0.043344935763593,False
+BLAST Bounty 2026 Season 2 Finals,Rank logistic,paiN,18.0,0.060924519482829474,False
+BLAST Bounty 2026 Season 2 Finals,Rank logistic,Astralis,15.0,0.09162852779168432,False
+BLAST Bounty 2026 Season 2 Finals,Rank logistic,FaZe,13.0,0.07441330993863342,False
+BLAST Bounty 2026 Season 2 Finals,Rank logistic,The MongolZ,12.0,0.09588963651949879,False
+BLAST Bounty 2026 Season 2 Finals,Rank logistic,Liquid,20.0,0.041490445592147436,False
+BLAST Bounty 2026 Season 2 Finals,Rank logistic,Spirit,3.0,0.4702042241049254,False
+BLAST Bounty 2026 Season 2 Finals,Elo (tuned),MOUZ,10.0,0.21968480225618717,True
+BLAST Bounty 2026 Season 2 Finals,Elo (tuned),3DMAX,22.0,0.005607371832808852,False
+BLAST Bounty 2026 Season 2 Finals,Elo (tuned),paiN,18.0,0.01058584635624354,False
+BLAST Bounty 2026 Season 2 Finals,Elo (tuned),Astralis,15.0,0.023069311810380966,False
+BLAST Bounty 2026 Season 2 Finals,Elo (tuned),FaZe,13.0,0.03233325782616444,False
+BLAST Bounty 2026 Season 2 Finals,Elo (tuned),The MongolZ,12.0,0.07186151026428542,False
+BLAST Bounty 2026 Season 2 Finals,Elo (tuned),Liquid,20.0,0.004027334098942969,False
+BLAST Bounty 2026 Season 2 Finals,Elo (tuned),Spirit,3.0,0.6328305655549865,False
+BLAST Bounty 2026 Season 2 Finals,"LR, no momentum",MOUZ,10.0,0.19449673379379276,True
+BLAST Bounty 2026 Season 2 Finals,"LR, no momentum",3DMAX,22.0,0.019227611472402383,False
+BLAST Bounty 2026 Season 2 Finals,"LR, no momentum",paiN,18.0,0.023464776875536438,False
+BLAST Bounty 2026 Season 2 Finals,"LR, no momentum",Astralis,15.0,0.05710678678290177,False
+BLAST Bounty 2026 Season 2 Finals,"LR, no momentum",FaZe,13.0,0.06895764334474086,False
+BLAST Bounty 2026 Season 2 Finals,"LR, no momentum",The MongolZ,12.0,0.05804594744254957,False
+BLAST Bounty 2026 Season 2 Finals,"LR, no momentum",Liquid,20.0,0.015379637808287553,False
+BLAST Bounty 2026 Season 2 Finals,"LR, no momentum",Spirit,3.0,0.5633208624797886,False
+BLAST Bounty 2026 Season 2 Finals,"RF, no momentum",MOUZ,10.0,0.18002043988256006,True
+BLAST Bounty 2026 Season 2 Finals,"RF, no momentum",3DMAX,22.0,0.020442356950254145,False
+BLAST Bounty 2026 Season 2 Finals,"RF, no momentum",paiN,18.0,0.02341473861990704,False
+BLAST Bounty 2026 Season 2 Finals,"RF, no momentum",Astralis,15.0,0.055132906082633604,False
+BLAST Bounty 2026 Season 2 Finals,"RF, no momentum",FaZe,13.0,0.05097647496236294,False
+BLAST Bounty 2026 Season 2 Finals,"RF, no momentum",The MongolZ,12.0,0.06843908498213955,False
+BLAST Bounty 2026 Season 2 Finals,"RF, no momentum",Liquid,20.0,0.01495679455173971,False
+BLAST Bounty 2026 Season 2 Finals,"RF, no momentum",Spirit,3.0,0.5866172039684029,False
+Esports World Cup 2026,Uniform,Legacy,12.0,0.125,False
+Esports World Cup 2026,Uniform,Falcons,1.0,0.125,False
+Esports World Cup 2026,Uniform,Spirit,2.0,0.125,True
+Esports World Cup 2026,Uniform,Vitality,4.0,0.125,False
+Esports World Cup 2026,Uniform,G2,10.0,0.125,False
+Esports World Cup 2026,Uniform,FURIA,3.0,0.125,False
+Esports World Cup 2026,Uniform,FUT,14.0,0.125,False
+Esports World Cup 2026,Uniform,MOUZ,5.0,0.125,False
+Esports World Cup 2026,Rank logistic,Legacy,12.0,0.010417154023457111,False
+Esports World Cup 2026,Rank logistic,Falcons,1.0,0.388056586712163,False
+Esports World Cup 2026,Rank logistic,Spirit,2.0,0.16665866606235138,True
+Esports World Cup 2026,Rank logistic,Vitality,4.0,0.07458372632330275,False
+Esports World Cup 2026,Rank logistic,G2,10.0,0.02816612970455266,False
+Esports World Cup 2026,Rank logistic,FURIA,3.0,0.18733661149355574,False
+Esports World Cup 2026,Rank logistic,FUT,14.0,0.021694103261960716,False
+Esports World Cup 2026,Rank logistic,MOUZ,5.0,0.12308702241865654,False
+Esports World Cup 2026,Elo (tuned),Legacy,12.0,0.010815300225311904,False
+Esports World Cup 2026,Elo (tuned),Falcons,1.0,0.18482224307581654,False
+Esports World Cup 2026,Elo (tuned),Spirit,2.0,0.15803681823451593,True
+Esports World Cup 2026,Elo (tuned),Vitality,4.0,0.38414176327016925,False
+Esports World Cup 2026,Elo (tuned),G2,10.0,0.03744010723339237,False
+Esports World Cup 2026,Elo (tuned),FURIA,3.0,0.11242633231045682,False
+Esports World Cup 2026,Elo (tuned),FUT,14.0,0.016598798553808403,False
+Esports World Cup 2026,Elo (tuned),MOUZ,5.0,0.09571863709652871,False
+Esports World Cup 2026,"LR, no momentum",Legacy,12.0,0.014132732017075444,False
+Esports World Cup 2026,"LR, no momentum",Falcons,1.0,0.2590077918132045,False
+Esports World Cup 2026,"LR, no momentum",Spirit,2.0,0.1968088781627502,True
+Esports World Cup 2026,"LR, no momentum",Vitality,4.0,0.19818131034171516,False
+Esports World Cup 2026,"LR, no momentum",G2,10.0,0.041152618122004915,False
+Esports World Cup 2026,"LR, no momentum",FURIA,3.0,0.15895846785444953,False
+Esports World Cup 2026,"LR, no momentum",FUT,14.0,0.026010403918132252,False
+Esports World Cup 2026,"LR, no momentum",MOUZ,5.0,0.1057477977706678,False
+Esports World Cup 2026,"RF, no momentum",Legacy,12.0,0.013035228557857189,False
+Esports World Cup 2026,"RF, no momentum",Falcons,1.0,0.21052494205672456,False
+Esports World Cup 2026,"RF, no momentum",Spirit,2.0,0.20775840509299182,True
+Esports World Cup 2026,"RF, no momentum",Vitality,4.0,0.25391859826101254,False
+Esports World Cup 2026,"RF, no momentum",G2,10.0,0.0336820386906469,False
+Esports World Cup 2026,"RF, no momentum",FURIA,3.0,0.1543257353334522,False
+Esports World Cup 2026,"RF, no momentum",FUT,14.0,0.030604859575735038,False
+Esports World Cup 2026,"RF, no momentum",MOUZ,5.0,0.09615019243157963,False
+BLAST Open Porto 2026,Uniform,Spirit,1.0,0.25,True
+BLAST Open Porto 2026,Uniform,G2,9.0,0.125,False
+BLAST Open Porto 2026,Uniform,Falcons,2.0,0.125,False
+BLAST Open Porto 2026,Uniform,Vitality,4.0,0.125,False
+BLAST Open Porto 2026,Uniform,FURIA,3.0,0.125,False
+BLAST Open Porto 2026,Uniform,MOUZ,5.0,0.25,False
+BLAST Open Porto 2026,Rank logistic,Spirit,1.0,0.4403763173414889,True
+BLAST Open Porto 2026,Rank logistic,G2,9.0,0.015976039079845,False
+BLAST Open Porto 2026,Rank logistic,Falcons,2.0,0.18606472418601933,False
+BLAST Open Porto 2026,Rank logistic,Vitality,4.0,0.07527018830967354,False
+BLAST Open Porto 2026,Rank logistic,FURIA,3.0,0.13030532546115758,False
+BLAST Open Porto 2026,Rank logistic,MOUZ,5.0,0.1520074056218157,False
+BLAST Open Porto 2026,Elo (tuned),Spirit,1.0,0.43099896177140423,True
+BLAST Open Porto 2026,Elo (tuned),G2,9.0,0.02748214404350259,False
+BLAST Open Porto 2026,Elo (tuned),Falcons,2.0,0.07806130559112331,False
+BLAST Open Porto 2026,Elo (tuned),Vitality,4.0,0.3076092046173711,False
+BLAST Open Porto 2026,Elo (tuned),FURIA,3.0,0.04275697251423163,False
+BLAST Open Porto 2026,Elo (tuned),MOUZ,5.0,0.11309141146236718,False
+BLAST Open Porto 2026,"LR, no momentum",Spirit,1.0,0.47850286848065693,True
+BLAST Open Porto 2026,"LR, no momentum",G2,9.0,0.022824051622875853,False
+BLAST Open Porto 2026,"LR, no momentum",Falcons,2.0,0.115497848376234,False
+BLAST Open Porto 2026,"LR, no momentum",Vitality,4.0,0.1869813919292152,False
+BLAST Open Porto 2026,"LR, no momentum",FURIA,3.0,0.07411594356105479,False
+BLAST Open Porto 2026,"LR, no momentum",MOUZ,5.0,0.12207789602996334,False
+BLAST Open Porto 2026,"RF, no momentum",Spirit,1.0,0.4555283906655198,True
+BLAST Open Porto 2026,"RF, no momentum",G2,9.0,0.013393147021914908,False
+BLAST Open Porto 2026,"RF, no momentum",Falcons,2.0,0.1179227414908761,False
+BLAST Open Porto 2026,"RF, no momentum",Vitality,4.0,0.24232522863949918,False
+BLAST Open Porto 2026,"RF, no momentum",FURIA,3.0,0.05576740223597284,False
+BLAST Open Porto 2026,"RF, no momentum",MOUZ,5.0,0.11506308994621708,False
+FISSURE Playground 3,Uniform,FURIA,5.0,0.125,False
+FISSURE Playground 3,Uniform,G2,7.0,0.125,False
+FISSURE Playground 3,Uniform,BETBOOM,16.0,0.25,False
+FISSURE Playground 3,Uniform,MIBR,28.0,0.125,False
+FISSURE Playground 3,Uniform,Alliance,50.0,0.125,False
+FISSURE Playground 3,Uniform,Legacy,8.0,0.25,True
+FISSURE Playground 3,Rank logistic,FURIA,5.0,0.20655062471863359,False
+FISSURE Playground 3,Rank logistic,G2,7.0,0.15711646517076988,False
+FISSURE Playground 3,Rank logistic,BETBOOM,16.0,0.1496214803325243,False
+FISSURE Playground 3,Rank logistic,MIBR,28.0,0.051404280017232074,False
+FISSURE Playground 3,Rank logistic,Alliance,50.0,0.02217473054333681,False
+FISSURE Playground 3,Rank logistic,Legacy,8.0,0.41313241921750343,True
+FISSURE Playground 3,Elo (tuned),FURIA,5.0,0.2974246701991808,False
+FISSURE Playground 3,Elo (tuned),G2,7.0,0.16029432473103614,False
+FISSURE Playground 3,Elo (tuned),BETBOOM,16.0,0.11737331029978859,False
+FISSURE Playground 3,Elo (tuned),MIBR,28.0,0.012881269821164177,False
+FISSURE Playground 3,Elo (tuned),Alliance,50.0,0.04328641017180507,False
+FISSURE Playground 3,Elo (tuned),Legacy,8.0,0.3687400147770253,True
+FISSURE Playground 3,"LR, no momentum",FURIA,5.0,0.27595215962482267,False
+FISSURE Playground 3,"LR, no momentum",G2,7.0,0.1540725018799778,False
+FISSURE Playground 3,"LR, no momentum",BETBOOM,16.0,0.14322823845865748,False
+FISSURE Playground 3,"LR, no momentum",MIBR,28.0,0.03535664495157823,False
+FISSURE Playground 3,"LR, no momentum",Alliance,50.0,0.03627107553711388,False
+FISSURE Playground 3,"LR, no momentum",Legacy,8.0,0.35511937954785006,True
+FISSURE Playground 3,"RF, no momentum",FURIA,5.0,0.28741980042330073,False
+FISSURE Playground 3,"RF, no momentum",G2,7.0,0.14066286397993794,False
+FISSURE Playground 3,"RF, no momentum",BETBOOM,16.0,0.15319420441016074,False
+FISSURE Playground 3,"RF, no momentum",MIBR,28.0,0.027589907799055496,False
+FISSURE Playground 3,"RF, no momentum",Alliance,50.0,0.06565784217176165,False
+FISSURE Playground 3,"RF, no momentum",Legacy,8.0,0.32547538121578334,True
+StarLadder StarSeries Fall 2026,Uniform,Aurora,9.0,0.5,False
+StarLadder StarSeries Fall 2026,Uniform,Vitality,5.0,0.25,True
+StarLadder StarSeries Fall 2026,Uniform,FURIA,4.0,0.125,False
+StarLadder StarSeries Fall 2026,Uniform,MIBR,18.0,0.125,False
+StarLadder StarSeries Fall 2026,Rank logistic,Aurora,9.0,0.37341999276707205,False
+StarLadder StarSeries Fall 2026,Rank logistic,Vitality,5.0,0.31626206594796086,True
+StarLadder StarSeries Fall 2026,Rank logistic,FURIA,4.0,0.2714776481394139,False
+StarLadder StarSeries Fall 2026,Rank logistic,MIBR,18.0,0.038840293145553186,False
+StarLadder StarSeries Fall 2026,Elo (tuned),Aurora,9.0,0.29029121455559903,False
+StarLadder StarSeries Fall 2026,Elo (tuned),Vitality,5.0,0.5916697376491232,True
+StarLadder StarSeries Fall 2026,Elo (tuned),FURIA,4.0,0.11583675437540888,False
+StarLadder StarSeries Fall 2026,Elo (tuned),MIBR,18.0,0.002202293419868884,False
+StarLadder StarSeries Fall 2026,"LR, no momentum",Aurora,9.0,0.3545342102165362,False
+StarLadder StarSeries Fall 2026,"LR, no momentum",Vitality,5.0,0.4649417569782639,True
+StarLadder StarSeries Fall 2026,"LR, no momentum",FURIA,4.0,0.16933800738445778,False
+StarLadder StarSeries Fall 2026,"LR, no momentum",MIBR,18.0,0.01118602542074214,False
+StarLadder StarSeries Fall 2026,"RF, no momentum",Aurora,9.0,0.31809759333062215,False
+StarLadder StarSeries Fall 2026,"RF, no momentum",Vitality,5.0,0.5121409864881693,True
+StarLadder StarSeries Fall 2026,"RF, no momentum",FURIA,4.0,0.15886376106999395,False
+StarLadder StarSeries Fall 2026,"RF, no momentum",MIBR,18.0,0.010897659111214663,False
+ESL Pro League Season 24,Uniform,Aurora,9.0,0.125,False
+ESL Pro League Season 24,Uniform,1win,33.0,0.125,False
+ESL Pro League Season 24,Uniform,PARIVISION,20.0,0.125,False
+ESL Pro League Season 24,Uniform,Vitality,2.0,0.125,True
+ESL Pro League Season 24,Uniform,Spirit,1.0,0.125,False
+ESL Pro League Season 24,Uniform,Falcons,5.0,0.125,False
+ESL Pro League Season 24,Uniform,FURIA,4.0,0.125,False
+ESL Pro League Season 24,Uniform,MOUZ,3.0,0.125,False
+ESL Pro League Season 24,Rank logistic,Aurora,9.0,0.0481304094807565,False
+ESL Pro League Season 24,Rank logistic,1win,33.0,0.005788871108971702,False
+ESL Pro League Season 24,Rank logistic,PARIVISION,20.0,0.011241088411379135,False
+ESL Pro League Season 24,Rank logistic,Vitality,2.0,0.31566977219898673,True
+ESL Pro League Season 24,Rank logistic,Spirit,1.0,0.34786384437884216,False
+ESL Pro League Season 24,Rank logistic,Falcons,5.0,0.05238807858172297,False
+ESL Pro League Season 24,Rank logistic,FURIA,4.0,0.08097244215783432,False
+ESL Pro League Season 24,Rank logistic,MOUZ,3.0,0.13794549368150646,False
+ESL Pro League Season 24,Elo (tuned),Aurora,9.0,0.06805732449199449,False
+ESL Pro League Season 24,Elo (tuned),1win,33.0,0.002222235591941259,False
+ESL Pro League Season 24,Elo (tuned),PARIVISION,20.0,0.00414200337843799,False
+ESL Pro League Season 24,Elo (tuned),Vitality,2.0,0.5042351758325105,True
+ESL Pro League Season 24,Elo (tuned),Spirit,1.0,0.208458748397821,False
+ESL Pro League Season 24,Elo (tuned),Falcons,5.0,0.08692709172596609,False
+ESL Pro League Season 24,Elo (tuned),FURIA,4.0,0.03813853053518961,False
+ESL Pro League Season 24,Elo (tuned),MOUZ,3.0,0.08781889004613899,False
+ESL Pro League Season 24,"LR, no momentum",Aurora,9.0,0.0662786101417508,False
+ESL Pro League Season 24,"LR, no momentum",1win,33.0,0.004278892492974475,False
+ESL Pro League Season 24,"LR, no momentum",PARIVISION,20.0,0.009507358509367765,False
+ESL Pro League Season 24,"LR, no momentum",Vitality,2.0,0.4057522308396996,True
+ESL Pro League Season 24,"LR, no momentum",Spirit,1.0,0.29651990464950057,False
+ESL Pro League Season 24,"LR, no momentum",Falcons,5.0,0.06545911400422942,False
+ESL Pro League Season 24,"LR, no momentum",FURIA,4.0,0.05930346617818541,False
+ESL Pro League Season 24,"LR, no momentum",MOUZ,3.0,0.0929004231842919,False
+ESL Pro League Season 24,"RF, no momentum",Aurora,9.0,0.04521013576955131,False
+ESL Pro League Season 24,"RF, no momentum",1win,33.0,0.016385667878323816,False
+ESL Pro League Season 24,"RF, no momentum",PARIVISION,20.0,0.00945561834670149,False
+ESL Pro League Season 24,"RF, no momentum",Vitality,2.0,0.44819876578479123,True
+ESL Pro League Season 24,"RF, no momentum",Spirit,1.0,0.27654427159334977,False
+ESL Pro League Season 24,"RF, no momentum",Falcons,5.0,0.06759652777857288,False
+ESL Pro League Season 24,"RF, no momentum",FURIA,4.0,0.05204027738719342,False
+ESL Pro League Season 24,"RF, no momentum",MOUZ,3.0,0.08456873546151605,False
+Thunderpick World Championship 2026,Uniform,FURIA,4.0,0.25,True
+Thunderpick World Championship 2026,Uniform,Aurora,6.0,0.125,False
+Thunderpick World Championship 2026,Uniform,9z,17.0,0.125,False
+Thunderpick World Championship 2026,Uniform,Legacy,7.0,0.125,False
+Thunderpick World Championship 2026,Uniform,BETBOOM,14.0,0.125,False
+Thunderpick World Championship 2026,Uniform,Falcons,5.0,0.25,False
+Thunderpick World Championship 2026,Rank logistic,FURIA,4.0,0.3205944133077559,True
+Thunderpick World Championship 2026,Rank logistic,Aurora,6.0,0.13998160573565377,False
+Thunderpick World Championship 2026,Rank logistic,9z,17.0,0.03253664949191644,False
+Thunderpick World Championship 2026,Rank logistic,Legacy,7.0,0.11568500387147546,False
+Thunderpick World Championship 2026,Rank logistic,BETBOOM,14.0,0.04635582521675919,False
+Thunderpick World Championship 2026,Rank logistic,Falcons,5.0,0.34484650237643927,False
+Thunderpick World Championship 2026,Elo (tuned),FURIA,4.0,0.2574244509403449,True
+Thunderpick World Championship 2026,Elo (tuned),Aurora,6.0,0.17392386920230693,False
+Thunderpick World Championship 2026,Elo (tuned),9z,17.0,0.01606518626966561,False
+Thunderpick World Championship 2026,Elo (tuned),Legacy,7.0,0.06627259569972965,False
+Thunderpick World Championship 2026,Elo (tuned),BETBOOM,14.0,0.016544507588607243,False
+Thunderpick World Championship 2026,Elo (tuned),Falcons,5.0,0.4697693902993457,False
+Thunderpick World Championship 2026,"LR, no momentum",FURIA,4.0,0.3189116719552034,True
+Thunderpick World Championship 2026,"LR, no momentum",Aurora,6.0,0.15612814467575442,False
+Thunderpick World Championship 2026,"LR, no momentum",9z,17.0,0.02379022150714099,False
+Thunderpick World Championship 2026,"LR, no momentum",Legacy,7.0,0.08929592190099862,False
+Thunderpick World Championship 2026,"LR, no momentum",BETBOOM,14.0,0.03152626707749868,False
+Thunderpick World Championship 2026,"LR, no momentum",Falcons,5.0,0.3803477728834038,False
+Thunderpick World Championship 2026,"RF, no momentum",FURIA,4.0,0.3095344730113957,True
+Thunderpick World Championship 2026,"RF, no momentum",Aurora,6.0,0.15209129884347966,False
+Thunderpick World Championship 2026,"RF, no momentum",9z,17.0,0.027057698004300364,False
+Thunderpick World Championship 2026,"RF, no momentum",Legacy,7.0,0.077880243100047,False
+Thunderpick World Championship 2026,"RF, no momentum",BETBOOM,14.0,0.0361127903178644,False
+Thunderpick World Championship 2026,"RF, no momentum",Falcons,5.0,0.3973234967229128,False
+PGL Masters Bucharest 2026,Uniform,Vitality,2.0,0.125,False
+PGL Masters Bucharest 2026,Uniform,Natus Vincere,11.0,0.125,False
+PGL Masters Bucharest 2026,Uniform,Nemiga,21.0,0.125,False
+PGL Masters Bucharest 2026,Uniform,FUT,7.0,0.125,False
+PGL Masters Bucharest 2026,Uniform,FURIA,3.0,0.125,True
+PGL Masters Bucharest 2026,Uniform,BETBOOM,9.0,0.125,False
+PGL Masters Bucharest 2026,Uniform,Aurora,5.0,0.125,False
+PGL Masters Bucharest 2026,Uniform,MOUZ,4.0,0.125,False
+PGL Masters Bucharest 2026,Rank logistic,Vitality,2.0,0.3113107881480423,False
+PGL Masters Bucharest 2026,Rank logistic,Natus Vincere,11.0,0.03623059341386479,False
+PGL Masters Bucharest 2026,Rank logistic,Nemiga,21.0,0.016234822557019662,False
+PGL Masters Bucharest 2026,Rank logistic,FUT,7.0,0.10846225792554767,False
+PGL Masters Bucharest 2026,Rank logistic,FURIA,3.0,0.20052068385032226,True
+PGL Masters Bucharest 2026,Rank logistic,BETBOOM,9.0,0.04953635785576473,False
+PGL Masters Bucharest 2026,Rank logistic,Aurora,5.0,0.1093861955850937,False
+PGL Masters Bucharest 2026,Rank logistic,MOUZ,4.0,0.16831830066434483,False
+PGL Masters Bucharest 2026,Elo (tuned),Vitality,2.0,0.570856533418412,False
+PGL Masters Bucharest 2026,Elo (tuned),Natus Vincere,11.0,0.05722258540502811,False
+PGL Masters Bucharest 2026,Elo (tuned),Nemiga,21.0,0.003911964358067034,False
+PGL Masters Bucharest 2026,Elo (tuned),FUT,7.0,0.055275827103936324,False
+PGL Masters Bucharest 2026,Elo (tuned),FURIA,3.0,0.09691141257301941,True
+PGL Masters Bucharest 2026,Elo (tuned),BETBOOM,9.0,0.017115121548424716,False
+PGL Masters Bucharest 2026,Elo (tuned),Aurora,5.0,0.0631390935114977,False
+PGL Masters Bucharest 2026,Elo (tuned),MOUZ,4.0,0.1355674620816147,False
+PGL Masters Bucharest 2026,"LR, no momentum",Vitality,2.0,0.47541348232922764,False
+PGL Masters Bucharest 2026,"LR, no momentum",Natus Vincere,11.0,0.04797428661003706,False
+PGL Masters Bucharest 2026,"LR, no momentum",Nemiga,21.0,0.009819841464184176,False
+PGL Masters Bucharest 2026,"LR, no momentum",FUT,7.0,0.07961432202687252,False
+PGL Masters Bucharest 2026,"LR, no momentum",FURIA,3.0,0.14830012611035112,True
+PGL Masters Bucharest 2026,"LR, no momentum",BETBOOM,9.0,0.029416244611296865,False
+PGL Masters Bucharest 2026,"LR, no momentum",Aurora,5.0,0.07773690900673197,False
+PGL Masters Bucharest 2026,"LR, no momentum",MOUZ,4.0,0.13172478784129854,False
+PGL Masters Bucharest 2026,"RF, no momentum",Vitality,2.0,0.525437877248357,False
+PGL Masters Bucharest 2026,"RF, no momentum",Natus Vincere,11.0,0.03957074837085211,False
+PGL Masters Bucharest 2026,"RF, no momentum",Nemiga,21.0,0.01378645154116975,False
+PGL Masters Bucharest 2026,"RF, no momentum",FUT,7.0,0.0713316540204276,False
+PGL Masters Bucharest 2026,"RF, no momentum",FURIA,3.0,0.12853273678918792,True
+PGL Masters Bucharest 2026,"RF, no momentum",BETBOOM,9.0,0.0284134053955164,False
+PGL Masters Bucharest 2026,"RF, no momentum",Aurora,5.0,0.06310918857350331,False
+PGL Masters Bucharest 2026,"RF, no momentum",MOUZ,4.0,0.12981793806098604,False
+IEM Beijing 2026,Uniform,BETBOOM,7.0,0.125,False
+IEM Beijing 2026,Uniform,FURIA,1.0,0.125,False
+IEM Beijing 2026,Uniform,MOUZ,4.0,0.25,True
+IEM Beijing 2026,Uniform,The MongolZ,15.0,0.25,False
+IEM Beijing 2026,Uniform,Natus Vincere,10.0,0.125,False
+IEM Beijing 2026,Uniform,PARIVISION,13.0,0.125,False
+IEM Beijing 2026,Rank logistic,BETBOOM,7.0,0.03920249804993392,False
+IEM Beijing 2026,Rank logistic,FURIA,1.0,0.4704730769163976,False
+IEM Beijing 2026,Rank logistic,MOUZ,4.0,0.2411951533194086,True
+IEM Beijing 2026,Rank logistic,The MongolZ,15.0,0.0958741125986721,False
+IEM Beijing 2026,Rank logistic,Natus Vincere,10.0,0.08593697836400273,False
+IEM Beijing 2026,Rank logistic,PARIVISION,13.0,0.06731818075158506,False
+IEM Beijing 2026,Elo (tuned),BETBOOM,7.0,0.028079686986111217,False
+IEM Beijing 2026,Elo (tuned),FURIA,1.0,0.16439726784071382,False
+IEM Beijing 2026,Elo (tuned),MOUZ,4.0,0.4925962838410689,True
+IEM Beijing 2026,Elo (tuned),The MongolZ,15.0,0.08271785413638616,False
+IEM Beijing 2026,Elo (tuned),Natus Vincere,10.0,0.22212456953854287,False
+IEM Beijing 2026,Elo (tuned),PARIVISION,13.0,0.010084337657176994,False
+IEM Beijing 2026,"LR, no momentum",BETBOOM,7.0,0.042382327356775426,False
+IEM Beijing 2026,"LR, no momentum",FURIA,1.0,0.30412439651571455,False
+IEM Beijing 2026,"LR, no momentum",MOUZ,4.0,0.35793995050241134,True
+IEM Beijing 2026,"LR, no momentum",The MongolZ,15.0,0.0960910783028683,False
+IEM Beijing 2026,"LR, no momentum",Natus Vincere,10.0,0.1648090021767827,False
+IEM Beijing 2026,"LR, no momentum",PARIVISION,13.0,0.03465324514544754,False
+IEM Beijing 2026,"RF, no momentum",BETBOOM,7.0,0.04884535542875467,False
+IEM Beijing 2026,"RF, no momentum",FURIA,1.0,0.23573300687639828,False
+IEM Beijing 2026,"RF, no momentum",MOUZ,4.0,0.3860216057672377,True
+IEM Beijing 2026,"RF, no momentum",The MongolZ,15.0,0.11463568972878924,False
+IEM Beijing 2026,"RF, no momentum",Natus Vincere,10.0,0.17702906105664798,False
+IEM Beijing 2026,"RF, no momentum",PARIVISION,13.0,0.03773528114217209,False
+BLAST Rivals 2026 Season 2,Uniform,Falcons,6.0,0.125,False
+BLAST Rivals 2026 Season 2,Uniform,G2,12.0,0.125,False
+BLAST Rivals 2026 Season 2,Uniform,FURIA,2.0,0.25,True
+BLAST Rivals 2026 Season 2,Uniform,Vitality,3.0,0.125,False
+BLAST Rivals 2026 Season 2,Uniform,MOUZ,1.0,0.125,False
+BLAST Rivals 2026 Season 2,Uniform,Spirit,4.0,0.25,False
+BLAST Rivals 2026 Season 2,Rank logistic,Falcons,6.0,0.049835192164259086,False
+BLAST Rivals 2026 Season 2,Rank logistic,G2,12.0,0.017535591817182648,False
+BLAST Rivals 2026 Season 2,Rank logistic,FURIA,2.0,0.3447396455019304,True
+BLAST Rivals 2026 Season 2,Rank logistic,Vitality,3.0,0.07766836603114842,False
+BLAST Rivals 2026 Season 2,Rank logistic,MOUZ,1.0,0.3408835770212498,False
+BLAST Rivals 2026 Season 2,Rank logistic,Spirit,4.0,0.16933762746422965,False
+BLAST Rivals 2026 Season 2,Elo (tuned),Falcons,6.0,0.10507017733877701,False
+BLAST Rivals 2026 Season 2,Elo (tuned),G2,12.0,0.009950467965772586,False
+BLAST Rivals 2026 Season 2,Elo (tuned),FURIA,2.0,0.2183928779009239,True
+BLAST Rivals 2026 Season 2,Elo (tuned),Vitality,3.0,0.2550304071671564,False
+BLAST Rivals 2026 Season 2,Elo (tuned),MOUZ,1.0,0.16659946713998586,False
+BLAST Rivals 2026 Season 2,Elo (tuned),Spirit,4.0,0.24495660248738432,False
+BLAST Rivals 2026 Season 2,"LR, no momentum",Falcons,6.0,0.0951827172996825,False
+BLAST Rivals 2026 Season 2,"LR, no momentum",G2,12.0,0.018822985250210478,False
+BLAST Rivals 2026 Season 2,"LR, no momentum",FURIA,2.0,0.28287710984509384,True
+BLAST Rivals 2026 Season 2,"LR, no momentum",Vitality,3.0,0.17646991289611239,False
+BLAST Rivals 2026 Season 2,"LR, no momentum",MOUZ,1.0,0.19062834177992893,False
+BLAST Rivals 2026 Season 2,"LR, no momentum",Spirit,4.0,0.23601893292897191,False
+BLAST Rivals 2026 Season 2,"RF, no momentum",Falcons,6.0,0.1057915540440044,False
+BLAST Rivals 2026 Season 2,"RF, no momentum",G2,12.0,0.014925506442081115,False
+BLAST Rivals 2026 Season 2,"RF, no momentum",FURIA,2.0,0.25461694468033236,True
+BLAST Rivals 2026 Season 2,"RF, no momentum",Vitality,3.0,0.22325553953830257,False
+BLAST Rivals 2026 Season 2,"RF, no momentum",MOUZ,1.0,0.14364260400616582,False
+BLAST Rivals 2026 Season 2,"RF, no momentum",Spirit,4.0,0.2577678512891137,False
