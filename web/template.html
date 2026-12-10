@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CS2 Forecast</title>
+<style>
+  :root { --bg: #fff; --text: #222; --muted: #666; --line: #bbb; --bar: #333; --bar2: #ccc; --link: #0645ad; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #1e1e1e; --text: #ddd; --muted: #999; --line: #555; --bar: #ddd; --bar2: #555; --link: #8ab4f8; }
+  }
+  body { background: var(--bg); color: var(--text); font: 15px/1.45 Georgia, "Times New Roman", serif;
+         max-width: 720px; margin: 0 auto; padding: 16px; }
+  h1 { font-size: 24px; margin: 8px 0 2px; font-weight: normal; }
+  h2 { font-size: 18px; margin: 22px 0 8px; font-weight: normal; border-bottom: 1px solid var(--line); padding-bottom: 3px; }
+  p { margin: 6px 0; }
+  .muted { color: var(--muted); font-size: 13px; }
+  a { color: var(--link); }
+  select, button { font: 14px Arial, sans-serif; padding: 2px 4px; }
+  .form { margin: 8px 0; line-height: 2.2; }
+  .result { margin: 12px 0 4px; font-size: 17px; }
+  .bar { display: flex; height: 8px; margin: 6px 0; border: 1px solid var(--line); }
+  .bar div:first-child { background: var(--bar); } .bar div:last-child { background: var(--bar2); }
+  table { border-collapse: collapse; margin: 8px 0; font: 13px Arial, sans-serif; }
+  th, td { border: 1px solid var(--line); padding: 4px 8px; text-align: left; vertical-align: top; }
+  th { font-weight: bold; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .warn { color: #b35900; font-size: 14px; }
+  .odds td.barcell { width: 260px; }
+  .odds .fill { background: var(--bar); height: 10px; }
+  .pairs td { border: 0; padding: 2px 8px 2px 0; }
+  footer { margin-top: 28px; border-top: 1px solid var(--line); padding-top: 6px; }
+  @media (max-width: 560px) { .odds td.barcell { width: 110px; } select { max-width: 150px; } }
+</style>
+</head>
+<body>
+
+<h1>CS2 Forecast</h1>
+<p class="muted">CS 441 final project. Win probabilities for tier-1 Counter-Strike 2 matches, data up to <span id="asof"></span>.</p>
+
+<h2>Match prediction</h2>
+<div class="form">
+  <select id="teamA" aria-label="Team A"></select>
+  vs
+  <select id="teamB" aria-label="Team B"></select>
+  &nbsp;
+  <select id="fmt" aria-label="Format">
+    <option value="bo1">Best of 1</option><option value="bo3" selected>Best of 3</option><option value="bo5">Best of 5</option>
+  </select>
+  <button id="swap" type="button">swap</button>
+</div>
+
+<div class="result" id="result"></div>
+<div class="bar"><div id="barA"></div><div id="barB"></div></div>
+<p id="verdict"></p>
+<div id="warns"></div>
+
+<table>
+  <tr><th>Method</th><th id="hA">Team A</th><th id="hB">Team B</th></tr>
+  <tr><td>Logistic regression (final model)</td><td class="num" id="mA"></td><td class="num" id="mB"></td></tr>
+  <tr><td>Elo only</td><td class="num" id="eA"></td><td class="num" id="eB"></td></tr>
+  <tr><td>HLTV rank only</td><td class="num" id="rA"></td><td class="num" id="rB"></td></tr>
+</table>
+
+<p style="margin-top:14px">Team comparison:</p>
+<table id="cmp"></table>
+
+<h2>Bracket (title odds)</h2>
+<div class="form">
+  Teams: <select id="bsize"><option value="4">4</option><option value="8" selected>8</option></select>
+  &nbsp; <span id="rfmts"></span>
+</div>
+<table class="pairs" id="slots"></table>
+<table class="odds" id="odds"></table>
+
+<h2>Notes</h2>
+<p>The model is a logistic regression on differences between the two teams: last HLTV rank, Elo rating,
+match and map win rates, average Rating 3.0 of the last lineup, and lineup experience. It was trained on
+1,601 matches from 55 tier-1 LAN events (January 2025 to November 2026) collected from HLTV.org.</p>
+<p>Results on the held-out test period (July to November 2026, 314 matches):</p>
+<table id="testTbl"></table>
+<p>All methods pick the winner about 64% of the time. The model's probabilities are better calibrated
+(lower Brier score). Picks with 60–70% confidence were right 68% of the time, 70–80%: 70%, over 80%: 77%.</p>
+<p>Each team uses its latest state in the data, so roster changes after the cut-off are not known. Teams
+without a tier-1 match in the last 90 days are listed separately and flagged.</p>
+
+<footer class="muted" id="footer"></footer>
+
+<script>
+const DATA = /*__DATA__*/null;
+
+// ---------------------------------------------------------------- model (same as src/predict.py)
+const byId = Object.fromEntries(DATA.teams.map(t => [t.id, t]));
+const sigmoid = z => 1 / (1 + Math.exp(-z));
+
+function pairFeatures(A, B, fmt) {
+  return {
+    rank_logdiff: B.log_rank - A.log_rank,
+    elo_diff: A.elo - B.elo,
+    winrate_diff: A.winrate - B.winrate,
+    map_winrate_diff: A.map_winrate - B.map_winrate,
+    player_rating_diff: A.player_rating - B.player_rating,
+    experience_diff: A.experience - B.experience,
+    lineup_change_diff: A.lineup_change - B.lineup_change,
+    fmt_bo1: fmt === "bo1" ? 1 : 0,
+    fmt_bo5: fmt === "bo5" ? 1 : 0,
+  };
+}
+function logit(x) {
+  let z = 0;
+  DATA.features.forEach((f, i) => { z += DATA.coef[i] * (x[f] - DATA.mean[i]) / DATA.scale[i]; });
+  return z;
+}
+function swapped(x) {
+  const y = {};
+  for (const f of DATA.features) y[f] = DATA.non_diff.includes(f) ? x[f] : -x[f];
+  return y;
+}
+// average over both team orders, as in src/models.py
+function pModel(a, b, fmt) {
+  const x = pairFeatures(byId[a].s, byId[b].s, fmt);
+  return 0.5 * (sigmoid(logit(x)) + 1 - sigmoid(logit(swapped(x))));
+}
+function comb(n, k) { let r = 1; for (let i = 1; i <= k; i++) r = r * (n - k + i) / i; return r; }
+function seriesProb(p, fmt) {
+  const n = { bo1: 1, bo3: 3, bo5: 5 }[fmt], need = Math.floor(n / 2) + 1, q = 1 - p;
+  let s = 0; for (let k = 0; k < need; k++) s += comb(need - 1 + k, k) * Math.pow(p, need) * Math.pow(q, k);
+  return s;
+}
+function pElo(a, b, fmt) {
+  return seriesProb(1 / (1 + Math.pow(10, (byId[b].elo - byId[a].elo) / 400)), fmt);
+}
+function pRank(a, b) {
+  return sigmoid(DATA.rank_lr.coef * Math.log(byId[b].rank / byId[a].rank) + DATA.rank_lr.intercept);
+}
+function titleOdds(ids, fmts) {
+  let dists = ids.map(t => ({ [t]: 1 }));
+  for (const fmt of fmts) {
+    const next = [];
+    for (let i = 0; i < dists.length; i += 2) {
+      const L = dists[i], R = dists[i + 1], d = {};
+      for (const t in L) { let s = 0; for (const u in R) s += R[u] * pModel(+t, +u, fmt); d[t] = L[t] * s; }
+      for (const u in R) { let s = 0; for (const t in L) s += L[t] * (1 - pModel(+t, +u, fmt)); d[u] = R[u] * s; }
+      next.push(d);
+    }
+    dists = next;
+  }
+  return dists[0];
+}
+
+// ---------------------------------------------------------------- page
+const $ = id => document.getElementById(id);
+const pct = p => (100 * p).toFixed(1) + "%";
+const sorted = [...DATA.teams].sort((x, y) => (x.stale - y.stale) || (x.rank - y.rank) || x.name.localeCompare(y.name));
+const idByName = n => DATA.teams.find(t => t.name === n)?.id ?? sorted[0].id;
+
+function fillSelect(sel, value) {
+  sel.innerHTML = "";
+  for (const [label, list] of [["Active", sorted.filter(t => !t.stale)], ["Inactive (90+ days)", sorted.filter(t => t.stale)]]) {
+    const g = document.createElement("optgroup"); g.label = label;
+    for (const t of list) { const o = document.createElement("option"); o.value = t.id; o.textContent = `${t.name} (#${t.rank})`; g.appendChild(o); }
+    sel.appendChild(g);
+  }
+  sel.value = value;
+}
+
+function renderMatch() {
+  const a = +$("teamA").value, b = +$("teamB").value, fmt = $("fmt").value, A = byId[a], B = byId[b];
+  if (a === b) { $("result").textContent = "Choose two different teams."; $("verdict").textContent = ""; return; }
+  const p = pModel(a, b, fmt), pe = pElo(a, b, fmt), pr = pRank(a, b);
+  $("result").innerHTML = `<b>${A.name}</b> ${pct(p)} &ndash; ${pct(1 - p)} <b>${B.name}</b>`;
+  $("barA").style.width = 100 * p + "%"; $("barB").style.width = 100 * (1 - p) + "%";
+  const fav = p >= 0.5 ? A.name : B.name, c = Math.max(p, 1 - p);
+  $("verdict").textContent = c < 0.6
+    ? `Too close to call (slight edge to ${fav}).`
+    : `${fav} is favoured. On the test set, picks this confident were right ${c < 0.7 ? "68%" : c < 0.8 ? "70%" : "77%"} of the time.`;
+  $("warns").innerHTML = [A, B].filter(t => t.stale)
+    .map(t => `<p class="warn">Note: ${t.name} has not played a tier-1 match since ${t.last}; its data may be out of date.</p>`).join("");
+  $("hA").textContent = A.name; $("hB").textContent = B.name;
+  $("mA").textContent = pct(p); $("mB").textContent = pct(1 - p);
+  $("eA").textContent = pct(pe); $("eB").textContent = pct(1 - pe);
+  $("rA").textContent = pct(pr); $("rB").textContent = pct(1 - pr);
+  const rows = [
+    ["HLTV rank (last seen)", "#" + A.rank, "#" + B.rank],
+    ["Elo rating", A.elo.toFixed(0), B.elo.toFixed(0)],
+    ["Match win rate", pct(A.s.winrate), pct(B.s.winrate)],
+    ["Map win rate", pct(A.s.map_winrate), pct(B.s.map_winrate)],
+    ["Lineup rating, all data", A.s.player_rating.toFixed(3), B.s.player_rating.toFixed(3)],
+    ["Lineup rating, last 30 days", A.s.rating30.toFixed(3), B.s.rating30.toFixed(3)],
+    ["Tier-1 matches in data", A.matches, B.matches],
+    ["Last match", A.last, B.last],
+    ["Lineup", A.lineup.join(", "), B.lineup.join(", ")],
+  ];
+  $("cmp").innerHTML = `<tr><th></th><th>${A.name}</th><th>${B.name}</th></tr>` +
+    rows.map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join("");
+}
+
+const defaultBracket = ["Vitality", "Aurora", "MOUZ", "FUT", "FURIA", "Natus Vincere", "Spirit", "Falcons"];
+function buildBracket() {
+  const n = +$("bsize").value, prev = [...document.querySelectorAll("#slots select")].map(s => +s.value);
+  const rounds = n === 4 ? ["Semi-finals", "Final"] : ["Quarter-finals", "Semi-finals", "Final"];
+  $("rfmts").innerHTML = rounds.map((r, i) => `${r}: <select data-r="${i}">` +
+    ["bo1", "bo3", "bo5"].map(f => `<option value="${f}"${(i === rounds.length - 1 ? "bo5" : "bo3") === f ? " selected" : ""}>${f.toUpperCase()}</option>`).join("") +
+    `</select>`).join(" &nbsp; ");
+  $("slots").innerHTML = "";
+  for (let i = 0; i < n; i += 2) {
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td>${rounds[0].replace(/s$/, "")} ${i / 2 + 1}:</td><td></td><td>vs</td><td></td>`;
+    [i, i + 1].forEach((j, k) => {
+      const s = document.createElement("select"); s.setAttribute("aria-label", `Team ${j + 1}`);
+      fillSelect(s, prev[j] ?? idByName(defaultBracket[j])); s.addEventListener("change", renderBracket);
+      tr.children[k ? 3 : 1].appendChild(s);
+    });
+    $("slots").appendChild(tr);
+  }
+  $("rfmts").querySelectorAll("select").forEach(s => s.addEventListener("change", renderBracket));
+  renderBracket();
+}
+function renderBracket() {
+  const ids = [...document.querySelectorAll("#slots select")].map(s => +s.value);
+  if (new Set(ids).size !== ids.length) { $("odds").innerHTML = `<tr><td>Each team can appear only once.</td></tr>`; return; }
+  const fmts = [...document.querySelectorAll("#rfmts select")].map(s => s.value);
+  const odds = Object.entries(titleOdds(ids, fmts)).sort((x, y) => y[1] - x[1]);
+  $("odds").innerHTML = `<tr><th>Team</th><th>Title probability</th><th></th></tr>` + odds.map(([t, p]) =>
+    `<tr><td>${byId[t].name}</td><td class="num">${pct(p)}</td><td class="barcell"><div class="fill" style="width:${100 * p / odds[0][1]}%"></div></td></tr>`).join("");
+}
+
+$("asof").textContent = DATA.as_of;
+fillSelect($("teamA"), idByName("Vitality"));
+fillSelect($("teamB"), idByName("FURIA"));
+["teamA", "teamB", "fmt"].forEach(id => $(id).addEventListener("change", renderMatch));
+$("swap").addEventListener("click", () => { const a = $("teamA").value; $("teamA").value = $("teamB").value; $("teamB").value = a; renderMatch(); });
+$("bsize").addEventListener("change", buildBracket);
+$("testTbl").innerHTML = `<tr><th>Method</th><th>Accuracy</th><th>Brier score (lower is better)</th></tr>` +
+  Object.entries(DATA.test).map(([m, r]) => `<tr><td>${m}</td><td class="num">${pct(r.accuracy)}</td><td class="num">${r.brier == null ? "n/a" : r.brier.toFixed(3)}</td></tr>`).join("");
+renderMatch();
+buildBracket();
+
+// check against predictions computed in Python
+(function selfCheck() {
+  let worst = 0;
+  for (const c of DATA.checks) {
+    worst = Math.max(worst, Math.abs(pModel(c.a, c.b, c.fmt) - c.p), Math.abs(pElo(c.a, c.b, c.fmt) - c.elo), Math.abs(pRank(c.a, c.b) - c.rank));
+  }
+  const bc = DATA.bracket_check, odds = titleOdds(bc.teams.map(idByName), bc.formats);
+  for (const [name, p] of Object.entries(bc.odds)) worst = Math.max(worst, Math.abs(odds[idByName(name)] - p));
+  window.SELF_CHECK = { ok: worst < 1e-9, worst, n: DATA.checks.length };
+  $("footer").textContent = `Consistency check against the Python model: ${worst < 1e-9 ? "passed" : "FAILED"} ` +
+    `(${DATA.checks.length} matchups and one bracket). Code: src/predict.py, src/export_web.py.`;
+})();
+</script>
+</body>
+</html>
